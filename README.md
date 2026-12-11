@@ -105,7 +105,7 @@ references/
 
 MIT，见 [LICENSE](LICENSE)。
 
-蒸馏方法来自 [花叔的「女娲」huashu-nuwa](https://github.com/alchaincyf/nuwa-skill)（MIT）。调研内容是对公开报道与本人公开发布内容的引用与整理，版权归原作者与原媒体；引用处均标注出处，若权利人认为有不妥，开 issue 联系即删。
+蒸馏方法来自 [花叔的「女娲」huashu-nuwa](https://github.com/alchaincyf/nuwa-skill)（MIT）。调研内容是对公开报道与本人公开发布内容的引用与整理，版权归原作者与原媒体，不随本仓库许可转让；引用处均标注出处，若权利人认为有不妥，开 issue 联系即删。三类内容的权利归属详见 [NOTICE.md](NOTICE.md)。
 
 ## 一点提醒
 
