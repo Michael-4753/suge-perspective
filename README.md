@@ -33,7 +33,7 @@
 不用敲命令。把下面这句发给 WorkBuddy、豆包、Claude Code、Cursor 等带技能机制的 AI 平台，它会自己克隆、放到该放的目录、验证能否识别：
 
 ```
-请把这个 Skill 安装到你的用户级技能目录并启用。仓库地址：https://github.com/Michael-4753/suge-perspective —— 目录名用 suge-perspective，装到用户级（跨项目可用）而不是当前项目里；装完确认 SKILL.md 能被你的技能扫描机制认出，然后告诉我该说什么话能触发它。不要修改仓库里的任何文件。
+请把这个 Skill 安装到你的用户级技能目录并启用。仓库地址：https://github.com/Michael-4753/suge-perspective —— 目录名用 suge-perspective，装到用户级（跨项目可用）而不是当前项目里；装完确认 SKILL.md 能被你的技能扫描机制认出，然后告诉我该说什么话能触发它。不要修改仓库里的任何文件；如果直连克隆失败，就下载仓库 zip 解压到同一目录再确认。
 ```
 
 装完通常不用重启，宿主会扫到 `SKILL.md`。各平台目录不同，交给它自己判断即可——WorkBuddy 是 `~/.workbuddy/skills/`，Claude Code 是 `~/.claude/skills/`。
