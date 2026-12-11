@@ -28,7 +28,19 @@
 
 ## 安装
 
-WorkBuddy / Claude Code 等扫描 `skills` 目录的宿主，克隆到用户级 skill 目录即可：
+### 一句话安装（推荐）
+
+不用敲命令。把下面这句发给 WorkBuddy、豆包、Claude Code、Cursor 等带技能机制的 AI 平台，它会自己克隆、放到该放的目录、验证能否识别：
+
+```
+请把这个 Skill 安装到你的用户级技能目录并启用。仓库地址：https://github.com/Michael-4753/suge-perspective —— 目录名用 suge-perspective，装到用户级（跨项目可用）而不是当前项目里；装完确认 SKILL.md 能被你的技能扫描机制认出，然后告诉我该说什么话能触发它。不要修改仓库里的任何文件。
+```
+
+装完通常不用重启，宿主会扫到 `SKILL.md`。各平台目录不同，交给它自己判断即可——WorkBuddy 是 `~/.workbuddy/skills/`，Claude Code 是 `~/.claude/skills/`。
+
+如果对方没有技能机制（纯聊天窗口），就换个说法：让它把 [SKILL.md](https://github.com/Michael-4753/suge-perspective/blob/main/SKILL.md) 的全文当作常驻规则读一遍，之后按里面的方式回答 —— 效果差一档，因为读不到 `references/` 下的案例库和原话库。
+
+### 手动安装
 
 ```bash
 git clone https://github.com/Michael-4753/suge-perspective.git \
@@ -41,8 +53,6 @@ Windows（本仓库的原始环境）：
 git clone https://github.com/Michael-4753/suge-perspective.git `
   "$env:USERPROFILE\.workbuddy\skills\suge-perspective"
 ```
-
-装完无需重启，宿主会扫到 `SKILL.md`。
 
 ## 用法
 
